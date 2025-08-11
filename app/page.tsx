@@ -101,7 +101,7 @@ export default function Home() {
             <div>
               <strong>Dub — acquisition campaign</strong>
               <br />
-              <span className="muted">Currently</span>
+              <span className="muted">  Currently, we are partnering with Dub to create engaging content that drives traffic to their platform, earning revenue through the partnership.</span>
             </div>
           </div>
         </section>
