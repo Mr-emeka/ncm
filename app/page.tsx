@@ -1,102 +1,147 @@
+import Header from "@/component/header";
 import Image from "next/image";
 
 export default function Home() {
   return (
-    <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-      <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
-          <li className="mb-2 tracking-[-.01em]">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">
-              app/page.tsx
-            </code>
-            .
-          </li>
-          <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
-          </li>
-        </ol>
+    <div className="font-sans max-w-7xl mx-auto">
+      <Header />
+      <main className="flex flex-col row-start-2 items-center sm:items-start px-4 sm:p-0">
+        <section className="hero" aria-label="Hero">
+          <div className="hero-left py-4 sm:py-10">
+            <h1 className="headline">
+              We build brands and our own creative culture.
+            </h1>
+            <p className="sub">
+              newchaptermedia runs digital marketing campaigns for
+              forward-thinking brands (clients include <strong>Dub</strong>)
+              while publishing original content and digital products on Medium
+              and our storefront.
+            </p>
 
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
-          <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:w-auto"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
-          </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 w-full sm:w-auto md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Read our docs
+            <div className="cta">
+              <a className="btn primary" href="mailto://info@newchapter.media">
+                Work with us
+              </a>
+              <a className="btn" href="https://medium.com/the-new-chapter">
+                Read our Medium
+              </a>
+            </div>
+          </div>
+
+          <aside className="hero-right sm:py-10" aria-hidden="true">
+            <div className="card mb-6">
+              <h3 className="font-semibold text-md">What we do</h3>
+              <p className="muted">
+                Digital marketing, content strategy, paid social, growth
+                campaigns, and digital products for creators & entrepreneurs.
+              </p>
+            </div>
+
+            <div className="card">
+              <h3 className="font-semibold text-md">Trusted by</h3>
+              <p className="muted">
+                Worked with brands like <strong>Dub</strong> on audience growth,
+                creative ads, and content funnels.
+              </p>
+            </div>
+          </aside>
+        </section>
+
+        {/*  */}
+        <section id="work" aria-labelledby="services-heading" className="py-10">
+          <h2 id="services-heading" className="mt-8 font-bold text-3xl">
+            Services & Products
+          </h2>
+          <p className="mt-6 muted">
+            We sell both services (agency engagements) and digital products
+            (templates, playbooks and courses)
+          </p>
+
+          <div className="grid">
+            <div className="card">
+              <h3 className="font-semibold text-md">Digital Marketing</h3>
+              <p className="muted">
+                Full-funnel campaigns, paid social ads, creative production, and
+                analytics for brands and startups.
+              </p>
+            </div>
+
+            <div className="card">
+              <h3 className="font-semibold text-md">Content & Media</h3>
+              <p className="muted">
+                Original essays, case studies, and guides published on Medium
+                and promoted across channels.
+              </p>
+            </div>
+
+            <div className="card">
+              <h3 className="font-semibold text-md">Digital Products</h3>
+              <p className="muted">
+                Toolkits, templates, and guides (digital downloads purchasable
+                via our storefront).
+              </p>
+            </div>
+          </div>
+        </section>
+
+        {/*  */}
+        <section
+          id="portfolio"
+          aria-labelledby="portfolio-heading"
+          className="w-full py-10"
+        >
+          <h2 id="portfolio-heading " className="my-2 font-bold text-2xl">
+            <strong>Selected Work</strong>
+          </h2>
+          <p className="muted">
+            Growth campaign & creative direction for
+            <strong> Dub</strong>.
+          </p>
+          <div className="mt-6">
+            <div>
+              <strong>Dub — acquisition campaign</strong>
+              <br />
+              <span className="muted">Currently</span>
+            </div>
+          </div>
+        </section>
+        {/*  */}
+        <section
+          id="medium"
+          aria-labelledby="medium-heading"
+          className="w-full py-10"
+        >
+          <h2 id="medium-heading" className="mt-8 font-bold text-2xl">
+            We publish on Medium
+          </h2>
+          <p className="muted">
+            We write long-form content on creativity, marketing, and hustle
+            culture.
+          </p>
+
+          <div className="channels">
+            <a
+              className="chip"
+              href="https://medium.com/the-new-chapter"
+              target="_blank"
+              rel="noopener"
+            >
+              Medium
+            </a>
+          </div>
+        </section>
+      </main>
+      <footer>
+        <div>
+          © <strong>newchaptermedia</strong> — creative brand & digital
+          marketing
+        </div>
+
+        <div className="text-right">
+          <a href="mailto://info@newchapter.media">
+            <span className="muted">info@newchapter.media</span>
           </a>
         </div>
-      </main>
-      <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
       </footer>
     </div>
   );
