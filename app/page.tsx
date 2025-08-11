@@ -114,7 +114,7 @@ export default function Home() {
           <h2 id="medium-heading" className="mt-8 font-bold text-2xl">
             We publish on Medium
           </h2>
-          <p className="muted">
+          <p className="muted mb-10">
             We write long-form content on creativity, marketing, and hustle
             culture.
           </p>
@@ -131,13 +131,13 @@ export default function Home() {
           </div>
         </section>
       </main>
-      <footer>
+      <footer className="text-center">
         <div>
           © <strong>newchaptermedia</strong> — creative brand & digital
           marketing
         </div>
 
-        <div className="text-right">
+        <div className="text-right mx-auto sm:mx-0">
           <a href="mailto://info@newchapter.media">
             <span className="muted">info@newchapter.media</span>
           </a>

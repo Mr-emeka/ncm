@@ -3,7 +3,7 @@ import Image from "next/image";
 
 export default function Header() {
   return (
-    <header className="flex flex-row items-center  justify-between mt-5 py-2">
+    <header className="flex flex-row items-center  justify-between mt-5 py-2 px-4 sm:px-0">
       <div className="flex  gap-x-4">
         <div
           className="logo-icon relative w-[50px] h-[50px]"
